@@ -1,0 +1,149 @@
+.flashcards-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 24px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.flashcards-card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.flashcards-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.flashcards-header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.flashcards-header p {
+  margin: 4px 0 0;
+  color: #6b7280;
+}
+
+.icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #ff7a18;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+textarea {
+  width: 100%;
+  height: 140px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 2px solid #e5e7eb;
+  font-size: 16px;
+  resize: none;
+  margin-bottom: 24px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 14px;
+  border: none;
+  background: #d1d5db;
+  color: white;
+  font-size: 18px;
+  cursor: not-allowed;
+}
+
+.generate-btn.active-orange {
+  background: #f97316;
+  cursor: pointer;
+}
+
+.card-wrapper {
+  margin-top: 40px;
+  background: #fff7ed;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.card-count {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.flashcard {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+  min-height: 220px;
+}
+
+.label {
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.flashcard h2 {
+  margin-top: 20px;
+}
+
+.hint {
+  margin-top: 15px;
+  color: #999;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.controls button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.controls button:nth-child(2) {
+  background: #fed7aa;
+}
+
+.controls button:nth-child(3) {
+  background: #f97316;
+  color: white;
+}                                                                                                                                           

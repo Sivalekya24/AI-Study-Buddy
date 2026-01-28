@@ -1,0 +1,143 @@
+/* ===== PAGE ===== */
+.aipanel-page {
+  min-height: 100vh;
+  background: #f6f8fc;
+  padding: 30px;
+  font-family: "Inter", sans-serif;
+}
+
+/* ===== HEADER BANNER ===== */
+.ai-header {
+  background: linear-gradient(135deg, #5f6afc, #8b4dfd);
+  color: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  margin-bottom: 40px;
+}
+
+.ai-header h1 {
+  font-size: 36px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ai-header p {
+  margin-top: 8px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* ===== CONTENT CONTAINER ===== */
+.ai-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== GRID (2 CARDS) ===== */
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* ===== CARD ===== */
+.ai-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.ai-card h2 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ===== PERFORMANCE BOXES ===== */
+.metric-box {
+  background: #f3f6ff;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.metric-box.green {
+  background: #ecfdf3;
+}
+
+.metric-box.purple {
+  background: #f6f0ff;
+}
+
+.metric-title {
+  font-size: 14px;
+  color: #555;
+}
+
+.metric-value {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress {
+  height: 6px;
+  background: #e4e7ec;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.progress-fill {
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(90deg,#22c55e,#4ade80);
+  border-radius: 8px;
+}
+
+/* ===== RECOMMENDATIONS ===== */
+.recommendation-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.recommendation-card h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.recommendation-card p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== BACK BUTTON ===== */
+.back-btn {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}

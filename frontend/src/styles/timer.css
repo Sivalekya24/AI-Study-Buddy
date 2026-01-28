@@ -1,0 +1,48 @@
+.timer-card {
+  margin-top: 30px;
+  padding: 28px 32px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #5f6df5, #8b4df7);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timer-left h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.timer-left p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.timer-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.timer-time {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.timer-btn {
+  background: white;
+  color: #6a5af9;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.timer-btn.reset {
+  background: rgba(255,255,255,0.25);
+  color: white;
+}

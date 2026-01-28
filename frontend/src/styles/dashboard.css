@@ -1,0 +1,81 @@
+.dashboard-page {
+  background: #f5f7fb;
+  padding: 30px 0;
+}
+
+/* CENTER EVERYTHING */
+.dashboard-page > * {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+}
+
+/* STATS */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat {
+  padding: 25px;
+  border-radius: 14px;
+  font-weight: bold;
+}
+
+.streak { background: #fff3e8; border: 2px solid #ffc89d; }
+.goal   { background: #ecfff4; border: 2px solid #aaf0c4; }
+.score  { background: #f8efff; border: 2px solid #d8b7ff; }
+
+/* TIMER 
+.timer-container {
+  background: linear-gradient(90deg, #6a5af9, #8e3cf7);
+  color: white;
+  padding: 25px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+*/
+/* BRAND */
+.brand-section {
+  text-align: center;
+  margin: 50px 0 30px;
+}
+
+.brand-section h1 {
+  font-size: 42px;
+}
+
+.brand-section p {
+  font-size: 18px;
+  color: #666;
+}
+
+/* FEATURES */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ai-btn {
+  background: linear-gradient(90deg,#6a5af9,#8e3cf7);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 16px;
+  margin-right: 10px;
+}
+
+.logout-btn {
+  background: #ff4d4f;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 16px;
+}
